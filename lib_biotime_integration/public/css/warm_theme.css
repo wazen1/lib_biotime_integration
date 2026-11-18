@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap');
+
+:root {
+  --warm-br: #6B3920;
+  --warm-br-dark: #2C1810;
+  --warm-gold: #C9902A;
+  --warm-gold-light: #E8B84B;
+  --warm-cream: #F5EFE6;
+  --warm-card: rgba(255, 255, 255, 0.88);
+  --warm-card-hover: rgba(255, 255, 255, 0.96);
+  --warm-border: rgba(201, 144, 42, 0.22);
+  --warm-shadow: 0 4px 24px rgba(107, 57, 32, 0.12);
+  --warm-shadow-lg: 0 12px 40px rgba(107, 57, 32, 0.18);
+  --warm-muted: #7C5C46;
+}
+
+/* Desk body font & overall theme override for HR pages */
+body[data-route*="attendance"],
+body[data-route*="leave"],
+body[data-route*="employee"],
+body[data-route*="shift"] {
+  font-family: 'Cairo', 'Inter', system-ui, sans-serif !important;
+}
+
+/* Workspace widgets styling (Number Cards, Charts, Quick Lists, Shortcuts) */
+.layout-main-section-wrapper .widget,
+.workspace-page .widget,
+.number-card,
+.widget-number-card,
+.widget-chart,
+.widget-quick-list,
+.widget-shortcuts {
+  background: var(--warm-card) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid var(--warm-border) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--warm-shadow) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.layout-main-section-wrapper .widget:hover,
+.workspace-page .widget:hover,
+.widget-number-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: var(--warm-shadow-lg) !important;
+}
+
+/* Titles and Headers */
+.widget-title,
+.widget-head,
+.number-card-title,
+.page-title,
+.workspace-title {
+  color: var(--warm-br) !important;
+  font-family: 'Cairo', sans-serif !important;
+  font-weight: 800 !important;
+}
+
+/* Number Card values */
+.widget-number-card .number-card-value,
+.number-card .number-card-value {
+  color: var(--warm-br) !important;
+  font-family: 'Cairo', sans-serif !important;
+  font-weight: 900 !important;
+}
+
+/* Buttons and Primary Accents */
+.btn-primary {
+  background-color: var(--warm-gold) !important;
+  border-color: var(--warm-gold) !important;
+  color: #ffffff !important;
+  font-family: 'Cairo', sans-serif !important;
+  font-weight: 700 !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--warm-br) !important;
+  border-color: var(--warm-br) !important;
+}
+
+/* Badges & Pills */
+.indicator-pill.green, .badge-success {
+  background-color: rgba(45, 125, 83, 0.15) !important;
+  color: #2d7d53 !important;
+  border: 1px solid rgba(45, 125, 83, 0.3) !important;
+}
+
+.indicator-pill.orange, .indicator-pill.yellow, .badge-warning {
+  background-color: rgba(201, 144, 42, 0.15) !important;
+  color: #c9902a !important;
+  border: 1px solid rgba(201, 144, 42, 0.3) !important;
+}
+
+.indicator-pill.red, .badge-danger {
+  background-color: rgba(192, 57, 43, 0.12) !important;
+  color: #c0392b !important;
+  border: 1px solid rgba(192, 57, 43, 0.3) !important;
+}
+
+.indicator-pill.blue {
+  background-color: rgba(107, 57, 32, 0.12) !important;
+  color: #6b3920 !important;
+  border: 1px solid rgba(107, 57, 32, 0.3) !important;
+}

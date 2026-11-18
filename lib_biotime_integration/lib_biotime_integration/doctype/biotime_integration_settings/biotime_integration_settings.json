@@ -1,0 +1,191 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2026-09-08 09:32:29.170551",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_connection",
+  "enabled",
+  "company",
+  "biotime_version",
+  "sync_mode",
+  "column_break_connection",
+  "base_url",
+  "api_username",
+  "api_password",
+  "verify_ssl",
+  "section_sync",
+  "timezone",
+  "sync_interval_minutes",
+  "initial_sync_from",
+  "allow_auto_checkin_creation",
+  "section_status",
+  "last_successful_sync",
+  "last_sync_message"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_connection",
+   "fieldtype": "Section Break",
+   "label": "\u0627\u062a\u0635\u0627\u0644 BioTime"
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "\u062a\u0641\u0639\u064a\u0644 \u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629"
+  },
+  {
+   "default": "Lib",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "\u0627\u0644\u0634\u0631\u0643\u0629",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "biotime_version",
+   "fieldtype": "Select",
+   "label": "\u0625\u0635\u062f\u0627\u0631 BioTime",
+   "options": "8.5\n9\n\u0625\u0635\u062f\u0627\u0631 \u0622\u062e\u0631"
+  },
+  {
+   "default": "\u0633\u062d\u0628 \u0639\u0628\u0631 API",
+   "fieldname": "sync_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0631\u0628\u0637",
+   "options": "\u0633\u062d\u0628 \u0639\u0628\u0631 API\n\u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0645\u0644\u0641 \u0622\u0645\u0646\n\u0627\u0633\u062a\u0642\u0628\u0627\u0644 \u0645\u0646 \u062e\u062f\u0645\u0629 \u0645\u062d\u0644\u064a\u0629",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_connection",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "base_url",
+   "fieldtype": "Data",
+   "label": "\u0631\u0627\u0628\u0637 \u062e\u0627\u062f\u0645 BioTime"
+  },
+  {
+   "fieldname": "api_username",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0645\u0633\u062a\u062e\u062f\u0645 API"
+  },
+  {
+   "fieldname": "api_password",
+   "fieldtype": "Password",
+   "label": "\u0643\u0644\u0645\u0629 \u0645\u0631\u0648\u0631 API"
+  },
+  {
+   "default": "1",
+   "fieldname": "verify_ssl",
+   "fieldtype": "Check",
+   "label": "\u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0634\u0647\u0627\u062f\u0629 \u0627\u0644\u0627\u062a\u0635\u0627\u0644"
+  },
+  {
+   "fieldname": "section_sync",
+   "fieldtype": "Section Break",
+   "label": "\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629"
+  },
+  {
+   "default": "Africa/Tripoli",
+   "fieldname": "timezone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u0627\u0644\u0645\u0646\u0637\u0642\u0629 \u0627\u0644\u0632\u0645\u0646\u064a\u0629",
+   "reqd": 1
+  },
+  {
+   "default": "5",
+   "fieldname": "sync_interval_minutes",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "\u0641\u062a\u0631\u0629 \u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629 \u0628\u0627\u0644\u062f\u0642\u0627\u0626\u0642",
+   "reqd": 1
+  },
+  {
+   "fieldname": "initial_sync_from",
+   "fieldtype": "Datetime",
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0628\u062f\u0627\u064a\u0629 \u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u0649"
+  },
+  {
+   "default": "0",
+   "fieldname": "allow_auto_checkin_creation",
+   "fieldtype": "Check",
+   "label": "\u0627\u0644\u0633\u0645\u0627\u062d \u0628\u0625\u0646\u0634\u0627\u0621 \u0633\u062c\u0644\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0648\u0627\u0644\u062e\u0631\u0648\u062c"
+  },
+  {
+   "fieldname": "section_status",
+   "fieldtype": "Section Break",
+   "label": "\u062d\u0627\u0644\u0629 \u0627\u0644\u0631\u0628\u0637"
+  },
+  {
+   "fieldname": "last_successful_sync",
+   "fieldtype": "Datetime",
+   "label": "\u0622\u062e\u0631 \u0645\u0632\u0627\u0645\u0646\u0629 \u0646\u0627\u062c\u062d\u0629",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_sync_message",
+   "fieldtype": "Small Text",
+   "label": "\u0622\u062e\u0631 \u0631\u0633\u0627\u0644\u0629 \u0645\u0632\u0627\u0645\u0646\u0629",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-09-09 13:04:15.111160",
+ "modified_by": "Administrator",
+ "module": "Lib BioTime Integration",
+ "name": "BioTime Integration Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "role": "HR User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

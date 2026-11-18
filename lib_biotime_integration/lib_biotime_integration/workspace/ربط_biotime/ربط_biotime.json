@@ -1,0 +1,61 @@
+{
+ "app": "lib_biotime_integration",
+ "charts": [],
+ "content": "[{\"id\": \"settings\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u0625\\u0639\\u062f\\u0627\\u062f\\u0627\\u062a BioTime\", \"col\": 4}}, {\"id\": \"mapping\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u0631\\u0628\\u0637 \\u0645\\u0648\\u0638\\u0641\\u064a BioTime\", \"col\": 4}}, {\"id\": \"transactions\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u062d\\u0631\\u0643\\u0627\\u062a BioTime\", \"col\": 4}}, {\"id\": \"exceptions\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u0627\\u0633\\u062a\\u062b\\u0646\\u0627\\u0621\\u0627\\u062a BioTime\", \"col\": 4}}, {\"id\": \"runs\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\u0633\\u062c\\u0644 \\u0645\\u0632\\u0627\\u0645\\u0646\\u0629 BioTime\", \"col\": 4}}]",
+ "creation": "2026-09-08 09:32:34.992561",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "clock",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "\u0631\u0628\u0637 BioTime",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-09-08 09:32:34.992561",
+ "modified_by": "Administrator",
+ "module": "Lib BioTime Integration",
+ "name": "\u0631\u0628\u0637 BioTime",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "doc_view": "",
+   "label": "\u0625\u0639\u062f\u0627\u062f\u0627\u062a BioTime",
+   "link_to": "BioTime Integration Settings",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "\u0631\u0628\u0637 \u0645\u0648\u0638\u0641\u064a BioTime",
+   "link_to": "BioTime Employee Mapping",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "\u062d\u0631\u0643\u0627\u062a BioTime",
+   "link_to": "BioTime Raw Transaction",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "\u0627\u0633\u062a\u062b\u0646\u0627\u0621\u0627\u062a BioTime",
+   "link_to": "BioTime Sync Exception",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "\u0633\u062c\u0644 \u0645\u0632\u0627\u0645\u0646\u0629 BioTime",
+   "link_to": "BioTime Sync Run",
+   "type": "DocType"
+  }
+ ],
+ "title": "\u0631\u0628\u0637 BioTime",
+ "type": "Workspace"
+}
